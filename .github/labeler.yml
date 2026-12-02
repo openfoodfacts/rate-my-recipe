@@ -1,5 +1,7 @@
 github_actions:
-- .github/**/*
+  - changed-files:
+      - any-glob-to-any-file: ['.github/**/*']
 
 Crowdin:
-- crowdin.yml
+  - changed-files:
+      - any-glob-to-any-file: ['crowdin.yml']
